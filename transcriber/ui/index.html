@@ -1,0 +1,39 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="ts-token" content="__TS_TOKEN__"><title>Transcript Studio</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="/ui/logo.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="/ui/app.css">
+</head><body>
+<aside><div class="brand"><img class="logo" src="/ui/logo.png" alt="">Transcript Studio</div>
+<button class="new" id="newBtn" type="button">＋ New transcript</button><div class="hlab">Saved transcripts</div><div id="hist" role="list"></div></aside>
+<main><div class="wrap">
+<section id="vHome">
+ <h1>Turn a video into text</h1><p class="sub">Paste a link and get a transcript you can read, search, copy, save and share.</p>
+ <div class="card">
+  <div class="seg" role="tablist"><button id="sYT" class="on" type="button" data-src="youtube">YouTube</button><button id="sRA" type="button" data-src="ramsey">Ramsey</button><button id="sCB" type="button" data-src="collegeboard">AP Classroom</button></div>
+  <div class="row"><input id="url" type="text" autocomplete="off" placeholder="https://www.youtube.com/watch?v=…" aria-label="Link"><button id="goBtn" class="btn" type="button" disabled>Get transcript</button></div>
+  <div id="hint" class="hint"></div>
+  <div class="opts"><label class="sw hidden" id="oaiWrap"><input type="checkbox" id="oai"> Faster: transcribe with OpenAI <span class="offdev">(sends audio to OpenAI, off-device)</span></label></div>
+  <div id="prog" class="prog hidden"><div class="pbar ind" id="pbar"><div></div></div><div class="pmsg"><span id="pstep" class="pstep"></span></div><div class="pmsg"><span id="pmsg">Starting…</span><span id="ppct"></span></div>
+   <div class="prow"><button id="setupCancel" class="btn g sm hidden" type="button">Cancel</button></div></div>
+  <div id="err" class="alert e hidden" role="alert"></div>
+  <div class="prow"><button id="setupRetry" class="btn sm hidden" type="button">Retry setup</button></div>
+ </div>
+ <div class="steps"><div class="st"><i>1</i><b>Choose a source</b><div>YouTube, a Ramsey lesson, or an AP Classroom video from your own account.</div></div><div class="st"><i>2</i><b>Paste the link</b><div>AP Classroom uses captions when they are available; otherwise a window opens to sign in and play the video.</div></div><div class="st"><i>3</i><b>Read &amp; share</b><div>Search, copy, or save as TXT, Markdown, PDF or Word.</div></div></div>
+</section>
+ <section id="vT" class="hidden"><div class="card">
+ <div class="thead"><div><h2 id="tTitle"></h2><div class="meta" id="tMeta"></div></div>
+  <div class="row"><button class="btn g sm" id="copyBtn" type="button">Copy</button>
+   <div class="menu"><button class="btn sm" id="saveBtn" type="button" aria-haspopup="true">Save &amp; share ▾</button><div class="dd" id="ddS">
+    <button type="button" data-fmt="txt">Save as Text (.txt)</button><button type="button" data-fmt="markdown">Save as Markdown (.md)</button><button type="button" data-fmt="pdf">Save as PDF</button><button type="button" data-fmt="docx">Save as Word (.docx)</button>
+    <button type="button" id="shareBtn">Email it…</button><button type="button" id="delBtn" class="danger">Delete</button></div></div></div></div>
+ <div class="tools"><input id="q" type="search" placeholder="Search in transcript (Enter = next)" aria-label="Search">
+  <span class="count" id="cnt" aria-live="polite"></span>
+  <span class="nav"><button class="btn g sm" id="prevBtn" type="button" title="Previous match (Shift+Enter)" disabled>↑</button><button class="btn g sm" id="nextBtn" type="button" title="Next match (Enter)" disabled>↓</button></span>
+  <label class="sw"><input type="checkbox" id="stamps" checked> Timestamps</label></div>
+ <div class="text" id="tText"></div></div></section>
+</div></main><div class="toast" id="toast" role="status"></div>
+<script src="/ui/stops.js"></script>
+<script src="/ui/app.js"></script>
+</body></html>

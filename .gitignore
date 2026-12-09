@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+dist/
+build/
+*.spec.bak
+.demo-home/
+/installer/MicrosoftEdgeWebview2Setup.exe

@@ -1,0 +1,44 @@
+{
+  "filteredResources": [
+    {
+      "resource": {
+        "__typename": "EmbeddedVideoResource",
+        "id": 101,
+        "displayName": "Topic 2.1 Daily Video 1",
+        "url": "https://apclassroom.collegeboard.org/30/home?apd=xgp6tmvhlm&unit=2",
+        "videoId": 501,
+        "providerVideoId": "xgp6tmvhlm",
+        "thumbnailUrl": "https://example.test/thumb.jpg"
+      },
+      "unit": 2,
+      "subunit": "2.1"
+    },
+    {
+      "resource": {
+        "__typename": "EmbeddedVideoResource",
+        "id": 102,
+        "displayName": "Topic 2.1 Daily Video 2",
+        "url": "https://apclassroom.collegeboard.org/30/home?apd=abcdefghij&unit=2",
+        "providerVideoId": "abcdefghij"
+      },
+      "unit": 2,
+      "subunit": "2.1"
+    },
+    {
+      "resource": {
+        "__typename": "AssessmentResource",
+        "id": 201,
+        "displayName": "Not a video",
+        "assessmentId": 9
+      },
+      "unit": 2
+    }
+  ],
+  "apdCarouselData": {
+    "30": {
+      "videos": [
+        {"displayName": "Topic 2.2 Daily Video 1", "providerVideoId": "klmnopqrst", "unit": 2, "url": "https://apclassroom.collegeboard.org/30/home?apd=klmnopqrst&unit=2"}
+      ]
+    }
+  }
+}

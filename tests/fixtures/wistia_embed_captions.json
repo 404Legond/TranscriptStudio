@@ -1,0 +1,15 @@
+{
+  "media": {
+    "hashedId": "xgp6tmvhlm",
+    "name": "Fixture: Unit 2 Daily Video 1",
+    "duration": 60.0,
+    "protected": false,
+    "captions": [
+      {
+        "language": "eng",
+        "text": "Welcome to the fixture lesson.\nThis sentence is original placeholder prose.\n\nThe next paragraph is also made up for tests."
+      }
+    ],
+    "assets": []
+  }
+}

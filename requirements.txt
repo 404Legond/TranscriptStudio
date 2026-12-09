@@ -1,0 +1,10 @@
+yt-dlp
+youtube-transcript-api
+faster-whisper
+fpdf2
+python-docx
+imageio-ffmpeg
+pywebview
+pytest
+pyinstaller
+yt-dlp[default]

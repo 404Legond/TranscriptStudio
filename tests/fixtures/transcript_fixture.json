@@ -1,0 +1,62 @@
+{
+ "id": "f1e7a0e00001",
+ "source": "youtube",
+ "url": "https://www.youtube.com/watch?v=FIXTURE0001",
+ "title": "FIXTURE: Sample budgeting lesson",
+ "method": "auto_captions",
+ "language": "en",
+ "created": 1792137600.0,
+ "segments": [
+  {
+   "start": 0,
+   "end": 6.2,
+   "text": "FIXTURE transcript for UI tests. Welcome to this sample lesson on building a monthly budget."
+  },
+  {
+   "start": 6.2,
+   "end": 11.8,
+   "text": "The first step is writing down every source of income you expect this month."
+  },
+  {
+   "start": 11.8,
+   "end": 18.4,
+   "text": "Next, list your fixed expenses: rent, utilities, insurance and any loan payments."
+  },
+  {
+   "start": 18.4,
+   "end": 24.9,
+   "text": "Then add the variable ones, like groceries and fuel, using last month as a guide."
+  },
+  {
+   "start": 24.9,
+   "end": 30.1,
+   "text": "A budget is simply a plan for every dollar before the month begins."
+  },
+  {
+   "start": 30.1,
+   "end": 36.7,
+   "text": "If income minus expenses is not zero, adjust the variable lines until it is."
+  },
+  {
+   "start": 36.7,
+   "end": 42.3,
+   "text": "Review the budget weekly; small corrections early save larger ones later."
+  },
+  {
+   "start": 42.3,
+   "end": 48.0,
+   "text": "Characters like <b>tags</b> & \"quotes\" must render as plain text, never as markup."
+  },
+  {
+   "start": 48.0,
+   "end": 51.5,
+   "text": "Unicode check: café, naïve, über, 東京."
+  },
+  {
+   "start": 65.0,
+   "end": 71.2,
+   "text": "That covers the basics. A budget you review is a budget that works."
+  }
+ ],
+ "note": ""
+}
