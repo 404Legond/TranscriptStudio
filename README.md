@@ -10,6 +10,13 @@ Desktop app: pick YouTube, Ramsey or AP Classroom, paste a link, get a transcrip
 Dev: `pip install -r requirements.txt && python run.py`. Tests: `python -m pytest -q` (`NET_TESTS=1` for real YouTube).
 Windows build: `powershell -ExecutionPolicy Bypass -File build_windows.ps1`.
 
+## Automatic updates
+Packaged Windows builds check the public GitHub Releases feed on launch. A newer
+installer is downloaded only after its SHA-256 sidecar matches; network or
+verification failures leave the current version untouched. To publish a new
+version, update `transcriber/__init__.py` and run
+`powershell -ExecutionPolicy Bypass -File publish_update.ps1`.
+
 ## Packaging (Windows)
 `build_windows.ps1` builds an onedir app from `TranscriptStudio.spec`. On first launch the app
 downloads ffmpeg 9.0.2 (gyan.dev essentials), deno 2.9.7 and faster-whisper
